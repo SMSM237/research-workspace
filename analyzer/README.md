@@ -2,9 +2,7 @@
 
 논문 PDF를 접수하고 그림과 해석이 연결된 Markdown·HTML 리포트를 만드는 Windows 구성입니다.
 
-<img src="assets/Resources/DEMO/Fig01.png" alt="공개 데모 리포트에 수록된 그림 1" width="660">
-
-*공개 데모 리포트에 수록된 그림 1.*
+[합성 예시 입력 열기](examples/demo.analysis.json)
 
 
 Python은 PDF 접수·원문 식별·대기열·Markdown 검증·Markdown/HTML 리포트 생성을 맡습니다. 분석 내용과 개념 이미지는 로그인한 ChatGPT Chat에서 얻습니다. 고정 프롬프트는 `src/figure_reports/resources/chat-analysis-prompt.md`입니다.

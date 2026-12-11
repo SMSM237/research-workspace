@@ -2,12 +2,7 @@
 
 Obsidian에서 연구 일정과 논문을 함께 관리하고, Android 홈 위젯에서 같은 할 일과 회의를 확인합니다. PC에서 분석을 요청한 논문은 원본 PDF와 연결된 그림 중심 리포트로 다시 읽을 수 있습니다.
 
-| 리포트의 첫 번째 그림 | 리포트의 두 번째 그림 |
-|:---:|:---:|
-| <img src="analyzer/assets/Resources/DEMO/Fig01.png" alt="합성 데이터로 만든 그림 1, 조건에 따라 내부 세포 수를 비교한 막대그래프" width="440"> | <img src="analyzer/assets/Resources/DEMO/Fig02.png" alt="공개 데모 리포트의 두 번째 합성 그림" width="440"> |
-| 리포트에서는 관측한 수와 전체 세포 수를 함께 읽습니다. | 다른 지표에서 관측한 변화가 어떤 결론을 뒷받침하는지 따져 봅니다. |
-
-*저장소에 포함된 합성 예시의 실제 출력 그림입니다. 두 그림의 관찰·해석·근거 위치는 [데모 리포트 입력](analyzer/examples/demo.analysis.json)에서 확인할 수 있습니다.*
+[예시 리포트 데이터 보기](analyzer/examples/demo.analysis.json) · [Android 위젯 0.3.6 다운로드](downloads/Research-Widget-0.3.6.apk)
 
 | 구성 | 버전 | 포함 내용 |
 |---|---|---|
