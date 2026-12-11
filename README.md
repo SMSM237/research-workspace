@@ -1,8 +1,13 @@
 # Research Workspace
 
-**Obsidian 연구 대시보드 · Chat 기반 논문 분석 구성 · Android 연구 위젯**
+Obsidian에서 연구 일정과 논문을 함께 관리하고, Android 홈 위젯에서 같은 할 일과 회의를 확인합니다. PC에서 분석을 요청한 논문은 원본 PDF와 연결된 그림 중심 리포트로 다시 읽을 수 있습니다.
 
-Windows PC, Mac, Android에서 같은 연구 노트를 사용하기 위한 개인 연구 환경입니다. 따뜻한 회색 바탕의 카드 대시보드에 할 일, 주간 기록, 달력, 회의 일정/회의록, 프로젝트 계획, 그래프와 논문 목록을 모았습니다.
+| 리포트의 첫 번째 그림 | 리포트의 두 번째 그림 |
+|:---:|:---:|
+| <img src="analyzer/assets/Resources/DEMO/Fig01.png" alt="합성 데이터로 만든 그림 1, 조건에 따라 내부 세포 수를 비교한 막대그래프" width="440"> | <img src="analyzer/assets/Resources/DEMO/Fig02.png" alt="공개 데모 리포트의 두 번째 합성 그림" width="440"> |
+| 리포트에서는 관측한 수와 전체 세포 수를 함께 읽습니다. | 다른 지표에서 관측한 변화가 어떤 결론을 뒷받침하는지 따져 봅니다. |
+
+*저장소에 포함된 합성 예시의 실제 출력 그림입니다. 두 그림의 관찰·해석·근거 위치는 [데모 리포트 입력](analyzer/examples/demo.analysis.json)에서 확인할 수 있습니다.*
 
 | 구성 | 버전 | 포함 내용 |
 |---|---|---|
@@ -47,3 +52,7 @@ Windows/Mac은 [Obsidian Git](https://github.com/Vinzent03/obsidian-git), Androi
 [검증 기록](docs/QA.md), [제3자 구성 요소](THIRD_PARTY_NOTICES.md), [라이선스](LICENSE)를 확인하세요. 배포 APK는 직접 설치하는 서명된 debug 빌드이며 Play Store 배포본은 아닙니다. 실기기의 런처와 절전 설정에 따라 위젯 동작이 달라질 수 있습니다.
 
 개인 논문, 원본 PDF, 실제 할 일/회의록, Chat 대화 이력, Git 인증 정보, 서명 키와 로컬 운영 상태는 포함하지 않습니다. 분석기 예제의 데이터와 그림은 명시적으로 표시된 합성 예시입니다.
+
+## 개발자와 라이선스
+
+개발자 **SMSM** · Copyright © 2026 SMSM. SMSM이 작성한 코드와 문서는 [MIT 라이선스](LICENSE)로 배포합니다. 소프트웨어의 사본이나 중요한 부분을 배포할 때는 저작권 고지와 라이선스 전문을 포함해 주세요. 외부 의존성·인용문·서비스 이름과 사용자가 넣은 연구 자료에는 각 권리자의 조건이 적용됩니다. [제3자 고지](THIRD_PARTY_NOTICES.md)에서 확인할 수 있습니다.

@@ -1,5 +1,8 @@
 # 연구 위젯 0.3.6
 
+Android 홈 화면의 **할 일**과 **회의** 탭에서 기록을 확인합니다. 처음 연결할 때는 앱에서 같은 Vault의 최상위 폴더를 선택하세요.
+
+
 기존 Obsidian의 `Tasks/할 일.md`를 읽고 수정하는 개인 설치용 Android 위젯입니다. 할 일 데이터를 새 형식으로 옮기지 않습니다.
 
 ## 휴대전화에서 설정
@@ -93,3 +96,5 @@ Java 17, Gradle 8.14.3, Android SDK 35, Android Gradle Plugin 8.11.1을 사용�
 `uri-fixture`는 QA 전용 수신기입니다. 휴대전화에 설치할 앱은 `app` 하나뿐입니다. 테스트 소스는 `tests/TaskDocumentTest.java`에 있습니다. 저장소 비밀키, 사용자 노트, 계정 정보는 소스 ZIP에 포함하지 않습니다.
 
 GitSync 연결 규격: https://gitsync.viscouspotenti.al/wiki/sync-options/background/custom-intent
+
+개발자 **SMSM** · [MIT 라이선스](../LICENSE) · [제3자 고지](../THIRD_PARTY_NOTICES.md)

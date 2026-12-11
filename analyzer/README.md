@@ -1,5 +1,12 @@
 # 논문 분석 구성
 
+논문 PDF를 접수하고 그림과 해석이 연결된 Markdown·HTML 리포트를 만드는 Windows 구성입니다.
+
+<img src="assets/Resources/DEMO/Fig01.png" alt="공개 데모 리포트에 수록된 그림 1" width="660">
+
+*공개 데모 리포트에 수록된 그림 1.*
+
+
 Python은 PDF 접수·원문 식별·대기열·Markdown 검증·Markdown/HTML 리포트 생성을 맡습니다. 분석 내용과 개념 이미지는 로그인한 ChatGPT Chat에서 얻습니다. 고정 프롬프트는 `src/figure_reports/resources/chat-analysis-prompt.md`입니다.
 
 ## Windows 설치
@@ -45,3 +52,5 @@ python -m pytest analyzer/tests -q
 ```
 
 이 패키지에는 PDF 엔진 바이너리, 사용자 PDF, 실행 상태, 계정 파일, 브라우저 프로필을 포함하지 않습니다.
+
+개발자 **SMSM** · [MIT 라이선스](../LICENSE) · [구성 요소별 고지](../THIRD_PARTY_NOTICES.md)
